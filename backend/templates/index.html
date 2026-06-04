@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Notes Dashboard</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <h2>📝 Notes Dashboard</h2>
+
+        <div>
+            <span>Welcome, User</span>
+        </div>
+    </nav>
+
+    <div class="container">
+
+        <h1>Your Notes</h1>
+
+        <div class="add-note">
+
+            <h3>Add New Note</h3>
+
+            <textarea
+                id="noteInput"
+                placeholder="Write your note here...">
+            </textarea>
+
+            <br>
+
+            <button
+                class="save-btn"
+                onclick="addNote()">
+
+                Add Note
+
+            </button>
+
+        </div>
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="🔍 Search notes..."
+            onkeyup="searchNotes()">
+
+        <h2>Saved Notes</h2>
+
+        <div id="notesContainer"></div>
+
+    </div>
+
+    <script src="{{ url_for('static',
+            filename='script.js') }}">
+    </script>
+
+</body>
+</html>
